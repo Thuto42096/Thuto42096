@@ -5,10 +5,21 @@ I am a **Junior Software Developer** focused on full-stack web development and W
 I build applications with React+Vite and Node.js, SQLite, and MongoDB, and I am developing my skills in Solidity and Ethereum smart contracts.
 ---
 ## Featured Projects
--- Zaka 
--- GrowFi
--- Stru
--- UbuntuHealth
+
+
+###Zaka 
+https://athletic-sparkle-production-1f86.up.railway.app/
+
+###GrowFi
+https://growfi-sigma.vercel.app/
+
+###Stru
+https://stru-phi.vercel.app/
+
+###UbuntuHealth
+https://ubuntuhealth.vercel.app/
+
+
 ---
 
 ## 🛠️ Technical Arsenal
