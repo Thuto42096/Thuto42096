@@ -7,16 +7,16 @@ I build applications with React+Vite and Node.js, SQLite, and MongoDB, and I am 
 ## Featured Projects
 
 
-###Zaka 
+Zaka =  
 https://athletic-sparkle-production-1f86.up.railway.app/
 
-###GrowFi
+GrowFi = 
 https://growfi-sigma.vercel.app/
 
-###Stru
+Stru =
 https://stru-phi.vercel.app/
 
-###UbuntuHealth
+UbuntuHealth = 
 https://ubuntuhealth.vercel.app/
 
 
